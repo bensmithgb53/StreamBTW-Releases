@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://raw.githubusercontent.com/bensmithgb53/StreamBTW-Cloudstream/builds/Daddylive/daddylive.jpg",
-        "fileHash": "sha256-3ddeadfbd69b94bd143f1f8a8564cffe4c587350e4605f21b8beb24712085e38",
+        "fileHash": "sha256-ac0e50f460fd96eeed0b6d797897dd7df0d02b8a43f9b667e89fc054beb9c8e9",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/bensmithgb53/StreamBTW-Releases",
-        "fileSize": 94325,
+        "fileSize": 90738,
         "status": 3,
         "language": "en",
         "authors": [
@@ -21,10 +21,10 @@
     },
     {
         "iconUrl": "https://damitv.st/favicon.ico",
-        "fileHash": "sha256-0dac90e36ba5917a23784b66dcd65f5faf70f24fb48c184c3c4f4be196fa503e",
+        "fileHash": "sha256-c09daf64dc5bb83aea5d41f70151aee62c7c1b8bb858e703c4fc55c52e77461d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/bensmithgb53/StreamBTW-Releases",
-        "fileSize": 119966,
+        "fileSize": 116320,
         "status": 3,
         "language": "en",
         "authors": [
@@ -41,10 +41,10 @@
     },
     {
         "iconUrl": "https://ppv.st/assets/img/ppv.png",
-        "fileHash": "sha256-0b37dcf7e10cad7d2451cf7510e5697bedd29355218c9491370456de2b2f56e2",
+        "fileHash": "sha256-e875b4f6168bffdf33c521176cf3b058e2452f372c28295a95589e5eed3de0a3",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/bensmithgb53/StreamBTW-Releases",
-        "fileSize": 54595,
+        "fileSize": 54596,
         "status": 1,
         "language": "en",
         "authors": [
@@ -61,10 +61,10 @@
     },
     {
         "iconUrl": "https://streamed.st/favicon.png",
-        "fileHash": "sha256-fd5a1f004251e21ec1fd585cf2bb8f61f5e7626e582b1f57eebdc261c3c0b73e",
+        "fileHash": "sha256-f7d32057547fbccce3673f38142f954e95ee5cc2304115fd9da8e81b44d901a2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/bensmithgb53/StreamBTW-Releases",
-        "fileSize": 76879,
+        "fileSize": 76871,
         "status": 1,
         "language": "en",
         "authors": [
@@ -81,10 +81,10 @@
     },
     {
         "iconUrl": "https://tap4sport.st/favicon.ico",
-        "fileHash": "sha256-c663680cdad4d855843ef6a61c75834fc04ff3a4d76fef772f90a94dc9f1c238",
+        "fileHash": "sha256-96b0cfca0903ef190893f55182d844039ebe6be46c264ec2c9b4726237925d65",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/bensmithgb53/StreamBTW-Releases",
-        "fileSize": 76866,
+        "fileSize": 76865,
         "status": 1,
         "language": "en",
         "authors": [
